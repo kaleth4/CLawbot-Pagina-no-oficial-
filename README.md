@@ -49,6 +49,7 @@ Si alguno de estos proveedores es comprometido, un atacante podría ejecutar có
 - 📊 Exfiltración de datos sensibles
 
 **Impacto:** `ALTO`
+<img width="1882" height="821" alt="image" src="https://github.com/user-attachments/assets/dbb46db0-d951-4cc5-8a5e-7a6a4e1f73f8" />
 
 ---
 
@@ -88,6 +89,7 @@ El script de gestión de temas (light/dark) lee valores directamente de `localSt
 Si existe una vulnerabilidad de **XSS** en cualquier otra parte del sitio, un atacante podría persistir un ataque manipulando este valor para inyectar clases o atributos maliciosos.
 
 **Impacto:** `BAJO/MEDIO`
+<img width="1249" height="699" alt="image" src="https://github.com/user-attachments/assets/fcf358b7-bd19-4361-9547-ac4c7a62aa57" />
 
 ---
 
