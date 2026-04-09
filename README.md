@@ -1,8 +1,6 @@
-# Reporte de Auditoría de Seguridad: Frontend (ClawBot)
+# 🛡️ Reporte de Auditoría de Seguridad - Frontend (ClawBot)
 
 ![Security Audit](https://img.shields.io/badge/Security-Audit-red.svg)
-
-# 🛡️ Reporte de Auditoría de Seguridad - Frontend (ClawBot)
 
 > Análisis exhaustivo de vulnerabilidades y debilidades de seguridad identificadas en el código fuente HTML/JS de la página principal.
 
